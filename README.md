@@ -43,6 +43,8 @@ python3 ./mureka.py <API_TOKEN>
 
 ## MCP server
 
+[![Mureka MCP connector](https://glama.ai/mcp/connectors/net.useapi/mureka/badges/score.svg)](https://glama.ai/mcp/connectors/net.useapi/mureka)
+
 useapi.net also runs a hosted [Model Context Protocol](https://modelcontextprotocol.io) server for Mureka, so an AI assistant such as Claude Code, Cursor or VS Code Copilot can use it with your Mureka subscription. It has 40 tools: songs from a prompt or your lyrics (style, voice, character, reference track or melody), instrumentals and lyrics, extend, section edits and remix, stems with MIDI and DAW sessions, sheet music (MusicXML and PDF), characters that make your own voice a reusable singer, uploads, YouTube import, and speech with voice cloning. Nothing to install or run locally.
 
 - Endpoint: `https://api.useapi.net/v1/mureka/mcp`
