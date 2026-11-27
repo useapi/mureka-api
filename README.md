@@ -102,6 +102,8 @@ The install asks for your useapi.net API token and keeps it in the system keycha
 
 [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) is a third-party REST API for AI websites. The Mureka API runs on your [Mureka subscription](https://www.mureka.ai/subscribe), so you spend its Gold at website-plan rates instead of prepaid developer-API pricing. See the [model matrix](https://useapi.net/model-matrix?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) and pricing on the [API overview](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
 
+Is Mureka working right now? See the [status page](https://useapi.net/status?api=mureka&utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
+
 Visit our [Discord Server](https://discord.gg/w28uK3cnmF) or [Telegram Channel](https://t.me/use_api) for any support questions and concerns.
 
 We regularly post guides and tutorials on the [YouTube Channel](https://www.youtube.com/@useapi-net).
