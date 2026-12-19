@@ -203,7 +203,7 @@ The song, and for `character` the character too. The one in this folder is the b
 ## Cost
 
 - Uploading a voice and creating a character are free.
-- A song costs the normal song price of the model, from your Mureka Premier Gold: 12 Mureka Gold per song on V9.5 (1.8 cents on Premier, as of October 2026) and 20 on O2, and each call returns two songs.
+- A song costs the normal song price of the model, from your Mureka Premier Gold: 15 Mureka Gold per song on V9.5 (2.25 cents on Premier, as of December 2026) and 20 on O2, and each call returns two songs.
 - Listing, publishing and deleting characters cost nothing.
 - API access is a flat [useapi.net subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), with no per-call charge from us.
 
