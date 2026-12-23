@@ -197,7 +197,7 @@ The song, and for `character` the character too. The one in this folder is the b
 
 - `lyrics`, **required**, the words to sing (up to 5,000 characters). Tag sections with `[Verse]`, `[Chorus]`, `[Bridge]`.
 - `desc`, the style: genres, moods and vocals, comma-separated (up to 1,000 characters). Valid values: [GET /music/moods-and-genres](https://useapi.net/docs/api-mureka-v1/get-mureka-music-moods-and-genres?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
-- `title` (up to 50 characters), `model` (`V9.5` default, `V9`, `V8`, `O2`, `V7.6`, `V7.5`) and `vocal_gender` (`female` or `male`) are optional.
+- `title` (up to 50 characters), `model` (`V9.5` default, `V9`, `V8`, `O2`, `V7.6`, `V7.5-all`) and `vocal_gender` (`female` or `male`) are optional.
 - `character` is used by the `character` command: `name` (required), `bio`, `tags`, `desc`, and `private`. This script makes characters private unless `private` is `false`, while the API itself defaults to public.
 
 ## Cost

@@ -28,7 +28,7 @@ python3 ./instrumental.py <API_TOKEN> [ACCOUNT] [PROMPTS_FILE]
 
 - `prompt` — describes the music: genre, instruments, mood, tempo (max 1,000 characters).
 - `title` — optional song title (max 50 characters).
-- `model` — optional: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`, `V7.5`.
+- `model` — optional: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`, `V7.5-all` (the only one on a free Mureka account).
 
 Reference tracks (`ref_id`) and melody motifs are documented on [POST /music/create-instrumental](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create-instrumental?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
 

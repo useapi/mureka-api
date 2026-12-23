@@ -41,6 +41,7 @@ Changelog:
 ==========
 
 - October 4, 2026: Initial release.
+- December 23, 2026: V7.5 is now V7.5-all, its current name at Mureka. It is the one model a free Mureka account can use.
 
 """
 
@@ -66,7 +67,7 @@ SLEEP_POLL = 15       # in seconds — a song takes ~45 seconds on average to ge
 # Current Mureka models for POST /music/create-instrumental. V9.5 is the API default when model is omitted.
 # Retired names (V7, O1, V6, V5.5) redirect to V7.6 — add any you want to use here.
 # See https://useapi.net/docs/api-mureka-v1/post-mureka-music-create-instrumental
-SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5']
+SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5-all']
 
 # Fields of each prompts.json entry that are sent to the endpoint as-is.
 # See https://useapi.net/docs/api-mureka-v1/post-mureka-music-create-instrumental for the full parameter set.

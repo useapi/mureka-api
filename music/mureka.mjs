@@ -40,6 +40,7 @@ Changelog:
 
 - June 22, 2026: Initial release.
 - October 4, 2026: V9.5 is the API default model; V9.5 added to SUPPORTED_MODELS. Retries HTTP 555 (6303), which Mureka returns when two submissions reach one account at the same moment.
+- December 23, 2026: V7.5-all added to SUPPORTED_MODELS. It is the one model a free Mureka account can use.
 
 */
 
@@ -60,7 +61,7 @@ const SLEEP_POLL = 15 * 1000; // in milliseconds — a song takes ~45 seconds on
 // Current Mureka models for POST /music/create. V9.5 is the API default when model is omitted.
 // The API also accepts older aliases (V7.5, V7, O1, V6) that map to current engines — add any
 // you want to use here. See https://useapi.net/docs/api-mureka-v1/post-mureka-music-create
-const SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6'];
+const SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5-all'];
 
 const urlAccounts = 'https://api.useapi.net/v1/mureka/accounts';
 const urlMusicCreate = 'https://api.useapi.net/v1/mureka/music/create';

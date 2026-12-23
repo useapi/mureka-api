@@ -29,7 +29,7 @@ If a `mureka_results.txt` file from a previous run is present, the script offers
 `prompts.json` is an array of prompt objects:
 
 - `prompt` — **required** text that guides the AI-written lyrics, style, mood, and theme (max 3000 characters).
-- `model` — optional. Supported values: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`. When omitted, the API applies its own default (currently `V9.5`). The API also still accepts older aliases (`V7.5`, `V7`, `O1`, `V6`) that map to current engines — add any you want to use to `SUPPORTED_MODELS` in `mureka.mjs` / `mureka.py`.
+- `model` — optional. Supported values: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`, `V7.5-all` (the only one on a free Mureka account). When omitted, the API applies its own default (currently `V9.5`).
 
 Every supported parameter is documented on [POST /music/create](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
 

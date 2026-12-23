@@ -41,6 +41,7 @@ Changelog:
 ==========
 
 - October 4, 2026: Initial release.
+- December 23, 2026: V7.5-all added to SUPPORTED_MODELS. It is the one model a free Mureka account can use.
 
 """
 
@@ -66,7 +67,7 @@ SLEEP_POLL = 15       # in seconds — a song takes ~45 seconds on average to ge
 # Current Mureka models for POST /music/create. V9.5 is the API default when model is omitted.
 # The API also accepts older aliases (V7.5, V7, O1, V6) that map to current engines — add any
 # you want to use here. See https://useapi.net/docs/api-mureka-v1/post-mureka-music-create
-SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6']
+SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5-all']
 
 # Fields of each prompts.json entry that are sent to the endpoint as-is.
 # See https://useapi.net/docs/api-mureka-v1/post-mureka-music-create for the full parameter set.

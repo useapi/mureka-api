@@ -30,7 +30,7 @@ python3 ./lyrics-song.py <API_TOKEN> [ACCOUNT] [PROMPTS_FILE]
 - `title` — optional song title (max 50 characters).
 - `desc` — optional comma-separated genres, moods and vocals, e.g. `indie pop, upbeat, female vocal` (max 1,000 characters). Valid values: [GET /music/moods-and-genres](https://useapi.net/docs/api-mureka-v1/get-mureka-music-moods-and-genres?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
 - `vocal_gender` — optional, `female` or `male`.
-- `model` — optional: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`, `V7.5`.
+- `model` — optional: `V9.5` (default), `V9`, `V8`, `O2`, `V7.6`, `V7.5-all` (the only one on a free Mureka account).
 
 Custom vocals (`vocal_id`), reference tracks (`ref_id`) and melody motifs (`motif_id`) need an uploaded file id; see [POST /music/create-advanced](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create-advanced?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api). To lengthen a result, pass its `song_id` to [POST /music/extend](https://useapi.net/docs/api-mureka-v1/post-mureka-music-extend?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api).
 

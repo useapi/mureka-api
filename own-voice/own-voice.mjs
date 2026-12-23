@@ -55,6 +55,7 @@ Changelog:
 ==========
 
 - October 18, 2026: Initial release.
+- December 23, 2026: V7.5 is now V7.5-all, its current name at Mureka. It is the one model a free Mureka account can use.
 
 */
 
@@ -67,7 +68,7 @@ const OUTPUT_DIR = 'output';
 const DEFAULT_SONG_FILE = 'song.json';
 const SLEEP_POLL = 15 * 1000;        // in milliseconds — a song takes about 45 to 90 seconds
 const MAX_POLL = 15 * 60 * 1000;     // in milliseconds — stop polling after 15 minutes
-const SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5'];
+const SUPPORTED_MODELS = ['V9.5', 'V9', 'V8', 'O2', 'V7.6', 'V7.5-all'];
 
 const urlAccounts = 'https://api.useapi.net/v1/mureka/accounts';
 const urlFilesVocal = 'https://api.useapi.net/v1/mureka/files/vocal/';
