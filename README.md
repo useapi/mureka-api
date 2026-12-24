@@ -123,7 +123,7 @@ Through useapi.net you need no Mureka platform key. You call the API with a usea
 
 ### How much does the Mureka API cost?
 
-Through useapi.net, a V9.5 song costs about 2.3 cents on Mureka Premier ($30 a month) or 3 cents on Pro ($10 a month), when you use the whole month's Gold. The official Mureka API charges 15 cents for a V9.5 song from your lyrics and 50 cents for one from a prompt (as of December 2026). A V8 song costs 1.8 cents on Premier and 2.4 on Pro, against 4.5 cents from lyrics. Lyrics are free. See the [price table](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api#pricing).
+Through useapi.net, a V9.5 song costs about 2.3 cents on Mureka Premier ($30 a month) or 3 cents on Pro ($10 a month), when you use the whole month's Gold. The official Mureka API charges 15 cents for a V9.5 song from your lyrics and 50 cents for one from a prompt (as of December 2026). A V8 song costs 1.8 cents on Premier and 2.4 on Pro, against 4.5 cents from lyrics. Lyrics are free. See the [price table](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api#pricing). The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api#calculator) works out the cost of your own request.
 
 ### Can the Mureka API sing in my own voice?
 
