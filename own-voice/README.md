@@ -23,7 +23,7 @@ The blog's cover also passed a 30-second reference track as `ref_id`, which this
 
 - [Node.js](https://nodejs.org) v21 or newer **or** [Python](https://www.python.org) 3.x (neither has any dependencies to install)
 - A useapi.net [API token](https://useapi.net/docs/start-here/setup-useapi?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api)
-- A connected [Mureka account](https://useapi.net/docs/start-here/setup-mureka?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) on a Mureka Premier subscription ($30 a month, as of October 2026): singing in your own voice is a Premier feature. A plan without characters answers [POST /music/characters](https://useapi.net/docs/api-mureka-v1/post-mureka-music-characters?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) with `403` `low vip level (6335)`. The docs name no plan requirement for uploading a voice.
+- A connected [Mureka account](https://useapi.net/docs/start-here/setup-mureka?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) on a Mureka Premier subscription ($30 a month, as of December 2026): singing in your own voice is a Premier feature. A plan without characters answers [POST /music/characters](https://useapi.net/docs/api-mureka-v1/post-mureka-music-characters?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) with `403` `low vip level (6335)`. The docs name no plan requirement for uploading a voice.
 - An MP3 of your voice. About 30 seconds of clear singing works best for a character.
 
 ## Step by step with curl

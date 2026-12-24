@@ -1,6 +1,6 @@
 # Mureka via useapi.net
 
-This extension connects the hosted useapi.net Mureka MCP server (`useapi-mureka`, 40 tools). The tools make songs and instrumentals, manage characters, remix, split stems, get sheet music and generate speech, with your Mureka website subscription.
+This extension connects the hosted useapi.net Mureka MCP server (`useapi-mureka`, 40 tools). The tools make songs and instrumentals, music for a picture, manage characters, remix songs or the user's own recording, split stems, download WAV, get sheet music and generate speech, with your Mureka website subscription.
 
 - Endpoint: https://api.useapi.net/v1/mureka/mcp (Streamable HTTP), authorized with the user's useapi.net API token in `USEAPI_TOKEN`.
 - Before the tools work, the user needs a useapi.net API token (https://useapi.net/docs/start-here/setup-useapi) and an account connected at https://useapi.net/docs/start-here/setup-mureka.

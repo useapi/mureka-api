@@ -68,7 +68,7 @@ The lyrics are transcribed from the recording, so read them against your own. Mu
 
 ## Cost and limits
 
-- 10 Mureka Gold per score (1.5 cents on Mureka Premier, 2 cents on Pro, as of October 2026), from your Mureka subscription. Not enough Gold answers `412`. Scoring the same YouTube link again returned the earlier zip without a second charge in our tests.
+- 10 Mureka Gold per score (1.5 cents on Mureka Premier, 2 cents on Pro, as of December 2026), from your Mureka subscription. Not enough Gold answers `412`. Scoring the same YouTube link again returned the earlier zip without a second charge in our tests.
 - The audio must be 10 seconds to 10 minutes long.
 - API access is a flat [useapi.net subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), with no per-call charge from us.
 
