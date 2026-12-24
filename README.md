@@ -110,7 +110,7 @@ The install asks for your useapi.net API token and keeps it in the system keycha
 
 ## Common questions
 
-<!-- Figures from useapi.net/docs/api-mureka-v1 (December 2026): Pro $10/month, Premier $30/month, a V9.5 or V9 song is 15 Gold = 3 cents on Pro and 2.25 on Premier, a V8 song 12 Gold = 2.4 and 1.8, O2 20 Gold = 4 and 3 cents, 10 generations (20 songs) at once per account, own voice as the singer Premier only, sheet music 10 Gold = 2 and 1.5 cents. Read again 2026-12-23, with $3.50 for each voice (normally $5) and $0.20 for a score on the official API. Official, per that page (verified live 2026-12-18): https://platform.mureka.ai/pricing (lyrics-to-song V9.5 $0.15, prompt-to-song V9.5 $0.50, V9 / V8 / O2 $0.045, prepaid top-up from $1,000 with 5 requests at once, $5 per voice). -->
+<!-- Figures from useapi.net/docs/api-mureka-v1 (December 2026): Pro $10/month, Premier $30/month, a V9.5 or V9 song is 15 Gold = 3 cents on Pro and 2.25 on Premier, a V8 song 12 Gold = 2.4 and 1.8, O2 20 Gold = 4 and 3 cents, 10 generations (20 songs) at once per Pro or Premier account and 2 generations on a free one, own voice as the singer Premier only, sheet music 10 Gold = 2 and 1.5 cents. Read again 2026-12-23, with $3.50 for each voice (normally $5) and $0.20 for a score on the official API. Official, per that page (verified live 2026-12-18): https://platform.mureka.ai/pricing (lyrics-to-song V9.5 $0.15, prompt-to-song V9.5 $0.50, V9 / V8 / O2 $0.045, prepaid top-up from $1,000 with 5 requests at once, $5 per voice). -->
 
 ### Is there a Mureka API?
 
@@ -138,7 +138,7 @@ Yes, and through useapi.net you can call it today: like Suno and Udio, Mureka wr
 
 ### How many songs can I make at once?
 
-Through useapi.net, one Mureka Pro or Premier account runs up to 10 generations at once, which is 20 songs. The official API's $1,000 balance runs 5 requests at once (as of December 2026). Each useapi.net subscription covers 3 Mureka accounts, and each extra $10 a month adds 3 more.
+Through useapi.net, one Mureka Pro or Premier account runs up to 10 generations at once, which is 20 songs. A free account runs 2 generations. The official API's $1,000 balance runs 5 requests at once (as of December 2026). Each useapi.net subscription covers 3 Mureka accounts, and each extra $10 a month adds 3 more.
 
 More answers: [Mureka API questions](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api#questions).
 
