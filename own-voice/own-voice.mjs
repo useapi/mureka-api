@@ -44,7 +44,7 @@ COMMAND is one of:
   It is only required when more than one Mureka account is configured.
 --song is optional — the song and character settings, song.json by default.
 
-Songs are saved as output/<title>_v<version>.mp3 in the current folder.
+Songs are saved as output/<title>_v<version>.m4a in the current folder.
 
 Example:
 --------
@@ -268,7 +268,7 @@ async function createSong(apiToken, account, song, voice) {
     for (let i = 0; i < songs.length; i++) {
         const s = songs[i];
         const safeTitle = (s.title || title || 'song').replace(/[\\/:*?"<>|\x00-\x1f]/g, '_').trim() || 'song';
-        const file = path.join(OUTPUT_DIR, `${safeTitle}_v${s.version ?? i + 1}.mp3`);
+        const file = path.join(OUTPUT_DIR, `${safeTitle}_v${s.version ?? i + 1}${s.mp3_url?.match(/\.\w+(?=$|\?)/)?.[0] ?? '.mp3'}`);
         console.info(`  ${s.song_id}  ${formatDuration(s.duration_milliseconds)}  ${file}`);
         if (s.mp3_url) await download(s.mp3_url, file);
         else console.warn(`  WARNING: no mp3_url for ${s.song_id}`);

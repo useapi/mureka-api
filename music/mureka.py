@@ -248,7 +248,9 @@ def download(apiToken):
                     url = (song or {}).get('mp3_url')
                     variant = (song or {}).get('version') or (i + 1)
                     if url:
-                        downloadMp3(url, f'{safeJob}_v{variant}.mp3', jobid, label)
+                        # Mureka's songs are .m4a files today: take the ending from the link.
+                        ext = os.path.splitext(urllib.parse.urlparse(url).path)[1] or '.mp3'
+                        downloadMp3(url, f'{safeJob}_v{variant}{ext}', jobid, label)
                     else:
                         print(f'🛑 No mp3_url for song {i + 1} of {jobid}:\n{label}\n', file=sys.stderr)
                 break

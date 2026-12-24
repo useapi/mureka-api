@@ -2,7 +2,14 @@
 
 Give Mureka a photo or a drawing and get two songs that fit it, through the [Mureka API](https://useapi.net/docs/api-mureka-v1?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) by [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api). You can add a line that says what music you want, or leave it to Mureka.
 
-`picture-to-song.mjs` (Node.js) and `picture-to-song.py` (Python) do the same thing. Each uploads the picture with [POST /files](https://useapi.net/docs/api-mureka-v1/post-mureka-files?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), asks for the songs with [POST /music/create](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), polls [GET /jobs/`jobid`](https://useapi.net/docs/api-mureka-v1/get-mureka-jobs-jobid?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) until they are ready, and saves both as MP3 files in `output/`.
+`picture-to-song.mjs` (Node.js) and `picture-to-song.py` (Python) do the same thing. Each uploads the picture with [POST /files](https://useapi.net/docs/api-mureka-v1/post-mureka-files?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), asks for the songs with [POST /music/create](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api), polls [GET /jobs/`jobid`](https://useapi.net/docs/api-mureka-v1/get-mureka-jobs-jobid?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) until they are ready, and saves both in `output/`.
+
+<img src="https://media.useapi.net/blog/2026-12-19-261219/fox-sunrise-kling-image-4.0-8k-reduced.jpg" alt="The picture sent to Mureka: a red fox in the snow at sunrise" width="480">
+
+With the prompt "calm winter morning", Mureka made two versions of an instrumental it named "Pale Sunrise" from this picture:
+
+- [Pale Sunrise, version 1](https://media.useapi.net/mureka/2026-12-23-picture-to-song-example/mureka-picture-song-pale-sunrise-1.m4a) (M4A, 2:47)
+- [Pale Sunrise, version 2](https://media.useapi.net/mureka/2026-12-23-picture-to-song-example/mureka-picture-song-pale-sunrise-2.m4a) (M4A, 3:11)
 
 ## Prerequisites
 
@@ -21,7 +28,7 @@ python3 ./picture-to-song.py <API_TOKEN> <PICTURE> [PROMPT] [ACCOUNT]
 For example:
 
 ```bash
-node ./picture-to-song.mjs <API_TOKEN> ./winter-forest.jpg "calm acoustic folk for a cold clear morning"
+node ./picture-to-song.mjs <API_TOKEN> ./fox.jpg "calm winter morning"
 ```
 
 - `PICTURE`: a jpg, png or webp file of up to 100 MB. None is included in this repo.

@@ -238,7 +238,8 @@ async function download(apiToken) {
                         const song = songs[i];
                         const url = song?.mp3_url;
                         const variant = song?.version ?? (i + 1);
-                        const filename = `${safeJob}_v${variant}.mp3`;
+                        // Mureka's songs are .m4a files today: take the ending from the link.
+                        const filename = `${safeJob}_v${variant}${url?.match(/\.\w+(?=$|\?)/)?.[0] ?? '.mp3'}`;
 
                         if (url)
                             await downloadMp3(url, filename, jobid, prompt);

@@ -46,7 +46,7 @@ COMMAND is one of:
   It is only required when more than one Mureka account is configured.
 --song is optional — the song and character settings, song.json by default.
 
-Songs are saved as output/<title>_v<version>.mp3 in the current folder.
+Songs are saved as output/<title>_v<version>.m4a in the current folder.
 
 Example:
 --------
@@ -330,7 +330,8 @@ def createSong(apiToken, account, song, voice):
     os.makedirs(OUTPUT_DIR, exist_ok=True)
     for i, s in enumerate(songs):
         safeTitle = re.sub(r'[\\/:*?"<>|\x00-\x1f]', '_', s.get('title') or song.get('title') or 'song').strip() or 'song'
-        file = os.path.join(OUTPUT_DIR, f'{safeTitle}_v{s.get("version") or i + 1}.mp3')
+        ext = os.path.splitext(urllib.parse.urlparse(s.get('mp3_url') or '').path)[1] or '.mp3'
+        file = os.path.join(OUTPUT_DIR, f'{safeTitle}_v{s.get("version") or i + 1}{ext}')
         print(f'  {s.get("song_id")}  {formatDuration(s.get("duration_milliseconds"))}  {file}')
         if s.get('mp3_url'):
             download(s['mp3_url'], file)

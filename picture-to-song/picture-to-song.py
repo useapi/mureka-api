@@ -23,6 +23,8 @@ import urllib.request
 
 API = 'https://api.useapi.net/v1/mureka'
 POLL_SECONDS = 10
+# Some servers refuse Python's default User-Agent.
+AGENT = {'User-Agent': 'picture-to-song.py'}
 MIME = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp'}
 
 if len(sys.argv) < 3:
@@ -34,7 +36,7 @@ ACCOUNT_ARG = sys.argv[4] if len(sys.argv) > 4 else ''
 
 def api(method, path, body=None, content_type='application/json'):
     """Any answer that is not 2xx stops the script with the API's own text."""
-    headers = {'Authorization': f'Bearer {TOKEN}'}
+    headers = {**AGENT, 'Authorization': f'Bearer {TOKEN}'}
     if body is not None:
         headers['Content-Type'] = content_type
     req = urllib.request.Request(f'{API}{path}', data=body, method=method, headers=headers)
@@ -48,6 +50,11 @@ def api(method, path, body=None, content_type='application/json'):
         except ValueError:
             pass
         sys.exit(f'{method} {path.split("?")[0]}: {e.code} {text}')
+
+
+def download(url, file):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT)) as res, open(file, 'wb') as f:
+        f.write(res.read())
 
 
 def pick_account():
@@ -91,8 +98,9 @@ def main():
     os.makedirs('output', exist_ok=True)
     for n, song in enumerate(job['response']['songs'], 1):
         title = re.sub(r'[\\/:*?"<>|]', '_', song['title'])
-        name = os.path.join('output', f'{title}-{n}.mp3')
-        urllib.request.urlretrieve(song['mp3_url'], name)
+        ext = os.path.splitext(urllib.parse.urlparse(song['mp3_url']).path)[1] or '.mp3'
+        name = os.path.join('output', f'{title}-{n}{ext}')
+        download(song['mp3_url'], name)
         print(f'{song["title"]}, {round(song["duration_milliseconds"] / 1000)} s, {song["description"]}: {name}')
 
 

@@ -69,7 +69,7 @@ const main = async () => {
 
   await mkdir('output', { recursive: true })
   for (const [n, song] of job.response.songs.entries()) {
-    const name = join('output', `${song.title.replace(/[\\/:*?"<>|]/g, '_')}-${n + 1}.mp3`)
+    const name = join('output', `${song.title.replace(/[\\/:*?"<>|]/g, '_')}-${n + 1}${extname(new URL(song.mp3_url).pathname) || '.mp3'}`)
     const res = await fetch(song.mp3_url)
     if (!res.ok) throw new Error(`download: ${res.status}`)
     await writeFile(name, Buffer.from(await res.arrayBuffer()))

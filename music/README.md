@@ -4,7 +4,7 @@ Batch-generate full songs with Mureka's models through the [Mureka API](https://
 
 Full walkthrough: **[How to Generate AI Music with the Mureka API (Suno / Udio Alternative)](https://useapi.net/docs/articles/mureka-bash?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api)**
 
-`mureka.mjs` (and its Python twin `mureka.py`) reads prompts from `prompts.json`, submits each one to [`POST /music/create`](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) in **async** mode (`async: true`), polls [`GET /jobs/{jobid}`](https://useapi.net/docs/api-mureka-v1/get-mureka-jobs-jobid?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) until each job is `completed`, and downloads every generated MP3. Each generation returns two songs (version `1` and `2`, occasionally a third), so a single prompt yields two or more `.mp3` files.
+`mureka.mjs` (and its Python twin `mureka.py`) reads prompts from `prompts.json`, submits each one to [`POST /music/create`](https://useapi.net/docs/api-mureka-v1/post-mureka-music-create?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) in **async** mode (`async: true`), polls [`GET /jobs/{jobid}`](https://useapi.net/docs/api-mureka-v1/get-mureka-jobs-jobid?utm_source=github.com&utm_medium=referral&utm_campaign=mureka-api) until each job is `completed`, and downloads every song. Each generation returns two songs (version `1` and `2`, occasionally a third), so a single prompt yields two or more `.m4a` files.
 
 ## Prerequisites
 

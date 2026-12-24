@@ -183,7 +183,7 @@ python3 ./own-voice.py <API_TOKEN> <COMMAND> [ARGS] [--account ACCOUNT] [--song 
 | `publish <CHARACTER_ID> private` or `public` | Hide a character, or publish it on mureka.ai |
 | `delete <CHARACTER_ID>` | Delete a character |
 
-`voice` and `character` also take a `vocal_id` you already uploaded instead of a file, so the same clip is not uploaded twice. `--account` is your Mureka account id (or its email), only needed when more than one account is configured. Songs are saved as `output/<title>_v<version>.mp3`.
+`voice` and `character` also take a `vocal_id` you already uploaded instead of a file, so the same clip is not uploaded twice. `--account` is your Mureka account id (or its email), only needed when more than one account is configured. Songs are saved as `output/<title>_v<version>.m4a`.
 
 ```bash
 node ./own-voice.mjs <API_TOKEN> character ./my-voice.mp3
